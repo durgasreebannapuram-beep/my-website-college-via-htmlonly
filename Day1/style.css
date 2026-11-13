@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    background-color: lightyellow;
+    margin: 20px;
+}
+
+header 
+ {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+#home
+    {
+       background-color: lightgreen;
+         padding: 20px;
+    }
+
+    h1,h2,p {
+        color: black;
+    }
+
+    nav a {
+        color:brown;
+        background-color: lightgray;
+        padding: 10px;
+        text-decoration: none;
+    }
+
+    
+  
